@@ -29,7 +29,7 @@ Issues = "https://github.com/sebpretzer/nyt-cooking/issues"
 nyt-cooking-mcp = "nyt_cooking.mcp.server:mcp.run"
 
 [build-system]
-requires = ["uv_build>=0.13.1,<0.14.0"]
+requires = ["uv_build>=0.14.0,<0.15.0"]
 build-backend = "uv_build"
 
 [dependency-groups]
